@@ -1,0 +1,16 @@
+{
+  "name": "savings-app",
+  "version": "1.0.0",
+  "description": "This is a simple web application created for learning purposes.  \r It allows 12 students to form a savings group with 3 fixed tiers:",
+  "main": "app.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "jest": "^30.2.0"
+  }
+}

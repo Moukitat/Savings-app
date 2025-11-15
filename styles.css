@@ -1,0 +1,137 @@
+/* Simple, clean design for students */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f5f7fb;
+  color: #1f2937;
+  padding: 20px;
+  line-height: 1.4;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 18px;
+}
+
+h1 {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  color: #555;
+  font-size: 14px;
+}
+
+.card {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 6px 18px rgba(31,41,55,0.06);
+}
+
+.form-row {
+  margin-bottom: 10px;
+}
+
+.form-row label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 14px;
+}
+
+.form-row input,
+.form-row select {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+}
+
+.row-inline {
+  display: flex;
+  gap: 8px;
+}
+
+.btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn.ghost {
+  background: white;
+  border: 1px solid #2563eb;
+  color: #2563eb;
+}
+
+.note {
+  color: #6b7280;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.note.small {
+  font-size: 12px;
+}
+
+.summary {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.summary > div {
+  background: #f8fafc;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #eef2ff;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th, td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #eef2ff;
+  text-align: left;
+  font-size: 14px;
+}
+
+.actions button {
+  margin-right: 6px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 14px;
+  color: #6b7280;
+  font-size: 13px;
+}
+
+@media (max-width: 700px) {
+  .summary { flex-direction: column; }
+  .row-inline { flex-direction: column; }
+  th, td { font-size: 12px; }
+}
