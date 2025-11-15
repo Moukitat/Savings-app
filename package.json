@@ -12,5 +12,8 @@
   "type": "commonjs",
   "devDependencies": {
     "jest": "^30.2.0"
+  },
+  "dependencies": {
+    "next": "^16.0.3"
   }
 }
